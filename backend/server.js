@@ -21,6 +21,10 @@ app.use(cors({
 
 app.use(express.json());
 
+app.get("/", (req, res) => {
+    res.send("Portfolio Backend is Running Successfully!");
+});
+
 
 // Gmail Email Configuration
 const transporter = nodemailer.createTransport({
