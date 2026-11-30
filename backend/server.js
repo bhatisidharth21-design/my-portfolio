@@ -7,9 +7,17 @@ require("dotenv").config();
 
 const app = express();
 
+
+const allowedOrigins = [
+    "http://127.0.0.1:5500",
+    "http://localhost:5500",
+    process.env.FRONTEND_URL
+].filter(Boolean);
+
 app.use(cors({
-    origin: ["http://127.0.0.1:5500", "http://localhost:5500"]
+    origin: allowedOrigins
 }));
+
 
 app.use(express.json());
 
