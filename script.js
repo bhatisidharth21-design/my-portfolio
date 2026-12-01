@@ -88,7 +88,7 @@ contactForm.addEventListener("submit", async function (e) {
     submitButton.innerText = "Sending...";
 
     try {
-        const response = await fetch("http://my-portfolio-tmq0.onrender.com/api/contact", {
+        const response = await fetch("https://my-portfolio-tmq0.onrender.com/api/contact", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
