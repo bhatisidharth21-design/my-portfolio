@@ -70,6 +70,8 @@ const Contact = mongoose.model("Contact", contactSchema);
 
 // Contact API
 app.post("/api/contact", async (req, res) => {
+
+    console.log("CONTACT FORM API HIT");
     try {
         const { name, email, subject, message } = req.body;
 
